@@ -1,0 +1,8 @@
+Welcome to the quotesby search app
+
+NOTE : THE API DOES NOT HAVE ENDPOINT FOR SINGLE QUOTES. SO I FILTER ALL RESULTS BASED ON A QUERY. SO MAY BE YOU FACE AN ERROR AT SOME POINT.
+
+FOR EX : AT VISITING SAVED LIKES.
+
+
+LINK : https://infallible-varahamihira-559b65.netlify.app/ :+1: 
